@@ -13,6 +13,8 @@ A T9 keyboard for Android phones with real number keys, with smart predictions t
 - Select, copy, cut, paste and copy history
 - Your own words and shortcuts, like `brb` for "be right back"
 - Suggests names from your contacts, if you allow it
+- Keys you can set up your way
+- Import and export, also for words from TT9
 - Adjustable text size and number of rows, light and dark theme
 - Everything works with just the arrow keys, or with touch
 - Under 3 MB, and light on memory
@@ -27,12 +29,14 @@ A T9 keyboard for Android phones with real number keys, with smart predictions t
 - **Arrows**: choose a word, OK to insert it without a space
 - **Hold a number**: type the number
 
-Used to 0 as space? You can swap 0 and # in the settings.
+Used to 0 as space, or want the menu on a soft key? You can change what the keys do under Keys in the settings.
 
 ## Install
 
 1. Download the APK from the [latest release](../../releases/latest) and install it.
 2. Open Smart T9 and follow Setup.
+
+If your phone only installs `com.android.cts` packages, like some Kyoceras, use `smart-t9-cts.apk` from the same release. It's the same app with a different package name.
 
 Needs Android 6 or newer. Tested on Android 8.1 and 14.
 
@@ -40,7 +44,7 @@ Needs Android 6 or newer. Tested on Android 8.1 and 14.
 
 Unfortunately, this is yet another project for the kosher phone world that has to stay closed. Others and I have learned the hard way what happens otherwise: the work ends up in someone's phone or ROM, they make money from it, and the person who built it gets nothing. You're free to use this, but it's not free to take.
 
-Everything you type stays local and private. The app has no internet permission, so it can't send anything anywhere.
+Everything you type stays local and private. The app never sends it anywhere. It only goes online when you check for updates.
 
 ## Why I made it
 
