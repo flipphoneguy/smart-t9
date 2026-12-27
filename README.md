@@ -26,7 +26,8 @@ A T9 keyboard for Android phones with real number keys, with smart predictions t
 - **0**: switch language, twice for capitals
 - **#**: space, hold for Enter
 - **\***: menu
-- **Arrows**: choose a word, OK to insert it without a space
+- **Arrows**: choose a word
+- **OK**: insert the word without a space, or with no word selected, search, go to the next field or send
 - **Hold a number**: type the number
 
 Used to 0 as space, or want the menu on a soft key? You can change what the keys do under Keys in the settings.
